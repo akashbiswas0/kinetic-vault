@@ -1,0 +1,39 @@
+{
+  "name": "wdk-chat-agent",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "convex:dev": "convex dev"
+  },
+  "dependencies": {
+    "@openzeppelin/confidential-contracts": "^0.3.0",
+    "@tetherto/wdk": "1.0.0-beta.6",
+    "@tetherto/wdk-mcp-toolkit": "github:tetherto/wdk-mcp-toolkit#30ce09f0dfa0fbc116397ebaa2b1da1c7aeda995",
+    "@tetherto/wdk-protocol-swap-velora-evm": "1.0.0-beta.4",
+    "@tetherto/wdk-wallet-evm": "^1.0.0-beta.10",
+    "@tetherto/wdk-wallet-evm-erc-4337": "1.0.0-beta.5",
+    "@zama-fhe/relayer-sdk": "0.4.2",
+    "convex": "^1.34.0",
+    "fhevmjs": "^0.6.2",
+    "next": "16.2.1",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "viem": "2.47.6",
+    "zustand": "5.0.12"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.2.2",
+    "@types/node": "25.5.0",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "eslint": "9.39.4",
+    "eslint-config-next": "16.2.1",
+    "tailwindcss": "4.2.2",
+    "typescript": "5.9.3"
+  }
+}
