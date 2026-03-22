@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@import "tailwindcss";
+
+@theme {
+  --color-surface: #0a0f13;
+  --color-background: #0a0f13;
+  --color-surface-container-lowest: #000000;
+  --color-surface-container-low: #0e1418;
+  --color-surface-container: #141a1f;
+  --color-surface-container-high: #1a2026;
+  --color-surface-container-highest: #1f272c;
+  --color-surface-variant: #1f272c;
+  
+  --color-primary: #3fff8b;
+  --color-primary-container: #13ea79;
+  --color-on-primary: #005d2c;
+  --color-on-primary-container: #004f24;
+  
+  --color-on-surface: #f3f7fd;
+  --color-on-surface-variant: #a7abb1;
+  
+  --color-secondary: #6e9bff;
+  --color-secondary-container: #0058ca;
+  --color-on-secondary-container: #f7f7ff;
+  
+  --color-error: #ff716c;
+  --color-error-container: #9f0519;
+  
+  --color-outline-variant: #43484d;
+  --color-outline: #71767b;
+
+  --font-headline: var(--font-space-grotesk), sans-serif;
+  --font-body: var(--font-manrope), sans-serif;
+  --font-label: var(--font-manrope), sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* Base custom classes from Mockup Details */
+@layer utilities {
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  }
+  .glass-panel {
+    background: rgba(31, 39, 44, 0.6);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+  }
+  .glass-card {
+    background: rgba(31, 39, 44, 0.4);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+  }
+  .asymmetric-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  }
+}
+
+@layer base {
+  /* Prevent horizontal scroll on mobile */
+  html, body {
+    overflow-x: hidden;
+    position: relative;
+    width: 100%;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* Improve touch accessibility */
+  button,
+  [role="button"],
+  input[type="button"],
+  input[type="submit"] {
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+
+  /* Prevent zoom on focus in iOS */
+  @media screen and (max-width: 768px) {
+    input, textarea, select {
+      font-size: 16px !important;
+    }
+  }
+}
